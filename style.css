@@ -1,0 +1,78 @@
+/* Styling my Page */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-color: #ffffff;
+  color: #222222;   
+}
+
+/* Header ID */
+#header {
+    background-color:#222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Footer ID */
+#footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Card Style */
+.card {
+    background-color: f9f9f9;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 8px;
+}
+
+/* Flex Container for Color Cards */
+.flex-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Color Card */
+.color-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 6px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Color Box */
+.color-box {
+    height: 60px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Color Classes */
+.dark {
+    background-color: #222222;
+}       
+.light {
+    background-color: #EEEEEE;
+}
+.sidebar {
+    background-color: #F4F4F4;
+}
+.events {
+    background-color: #f9f9f9;
+}
+
+
+/* Font Sample */
+.font-sample {
+    margin-top: 10px;
+    font-size: 18px;
+} 
